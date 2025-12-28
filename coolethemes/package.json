@@ -1,0 +1,21 @@
+{
+  "name": "coolethemes",
+  "displayName": "CooleThemes",
+  "description": "Cool themse for vs code.",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.107.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "CooleThemes",
+        "uiTheme": "vs-dark",
+        "path": "./themes/CooleThemes-color-theme.json"
+      }
+    ]
+  }
+}
